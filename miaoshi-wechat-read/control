@@ -1,0 +1,9 @@
+Package: com.ge.miaoshi.wechatread
+Name: MiaoshiWeChatRead
+Version: 2.2
+Architecture: iphoneos-arm64
+Description: WeChat inferred read receipts by Miaoshi
+Maintainer: Ge
+Author: Ge
+Section: Tweaks
+Depends: mobilesubstrate | ellekit
